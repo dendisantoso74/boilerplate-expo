@@ -9,6 +9,10 @@ export default function ProfileScreen() {
     <View style={styles.container}>
       <Text style={styles.title}>Profile Screen</Text>
       <Button title="Go Back" onPress={() => router.back()} />
+
+      <Text className="text-xl font-bold text-blue-500">
+        Welcome to Nativewind!
+      </Text>
     </View>
   );
 }
